@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T20:27:33+00:00",
+  "updated": "2026-12-10T14:03:50+00:00",
   "placeholder": false,
   "players": [
     {
@@ -19,7 +19,7 @@
         "barrels": 2958,
         "builds": 21832,
         "kd": 0.78,
-        "hours": 1084.5
+        "hours": 1085.0
       },
       "raw": {
         "deaths": 2033,
@@ -141,7 +141,7 @@
         "barrels": 17403,
         "builds": 645067,
         "kd": 1.47,
-        "hours": 5077.0
+        "hours": 5077.5
       },
       "raw": {
         "deaths": 8925,
@@ -406,7 +406,7 @@
         "barrels": 3150,
         "builds": 7197,
         "kd": 1.07,
-        "hours": 857.7
+        "hours": 858.2
       },
       "raw": {
         "deaths": 1302,
